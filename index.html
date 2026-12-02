@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АРХИВ // ГЛАВА 1: CARTOON CAT</title>
+    <style>
+        * { box-sizing: border-box; user-select: none; }
+        body {
+            margin: 0; padding: 20px;
+            background: #050304;
+            color: #e8dcc8;
+            font-family: "Courier New", Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%; max-width: 700px;
+            background: #0d0808;
+            border: 3px solid #3d1818;
+            padding: 25px;
+            box-shadow: 0 0 60px rgba(150, 0, 0, 0.25);
+        }
+        h1 {
+            color: #ff3333;
+            text-align: center;
+            letter-spacing: 3px;
+            margin-top: 0;
+            border-bottom: 2px solid #3d1818;
+            padding-bottom: 14px;
+        }
+        .chapter-box {
+            border: 2px solid #ffaa44;
+            background: #140d0a;
+            padding: 18px;
+            margin-bottom: 20px;
+        }
+        .chapter-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #ffaa44;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .ep-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 14px;
+        }
+        .ep-btn {
+            display: block;
+            background: #1f140e;
+            border: 1px solid #885522;
+            color: #f0e2d0;
+            text-decoration: none;
+            padding: 10px 14px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.15s;
+        }
+        .ep-btn:hover {
+            background: #ffaa44;
+            color: #000;
+            border-color: #ffaa44;
+        }
+        .chapter-locked {
+            border: 2px dashed #444;
+            background: #0a0a0a;
+            padding: 18px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>СЕКРЕТНЫЙ АРХИВ</h1>
+
+        <div class="chapter-box">
+            <div class="chapter-title">
+                <span>ГЛАВА 1: CARTOON CAT</span>
+                <span style="font-size:13px; color:#5cd65c;">[ ВСЕ ЧАСТИ ]</span>
+            </div>
+
+            <div class="ep-list">
+                <a href="part1.html" class="ep-btn">▶ Часть 1: Торговый центр (1998)</a>
+                <a href="part2.html" class="ep-btn">▶ Часть 2: Архив 2012 года</a>
+                <a href="part3.html" class="ep-btn">▶ Часть 3: Алекс скидывает видео</a>
+                <a href="part4.html" class="ep-btn">▶ Часть 4: Прямой эфир новостей и игра в Roblox (Пиццерия)</a>
+                <a href="part5.html" class="ep-btn">▶ Часть 5: Ночь Давида в Техасе (2011)</a>
+                <a href="part6.html" class="ep-btn">▶ Часть 6: Андрей из Оклахомы и топор (2011)</a>
+            </div>
+        </div>
+
+        <div class="chapter-locked">
+            <div style="font-size:18px; font-weight:bold; margin-bottom:6px;">
+                🔒 ГЛАВА 2: [ ДАННЫЕ ЗАСЕКРЕЧЕНЫ ]
+            </div>
+            <div style="font-size:13px;">
+                Новое расследование скоро начнётся...
+            </div>
+        </div>
+    </div>
+</body>
+</html>
